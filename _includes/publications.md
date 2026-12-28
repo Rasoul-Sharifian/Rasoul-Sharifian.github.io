@@ -36,18 +36,18 @@
     <strong>Co-supervisor</strong> · Dr. Navid Rabbani</p>
     <div class="thesis-links">
       <a class="thesis-primary" href="{{ site.thesis_url }}" target="_blank" rel="noopener" aria-label="Thesis on HAL (opens in a new tab)">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>
         Thesis
       </a>
       {% if site.defence_video %}
       <a href="{{ site.defence_video | escape }}" target="_blank" rel="noopener" aria-label="Defence Video (opens in a new tab)">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M9 7l8 5-8 5z"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M9 7l8 5-8 5z"/></svg>
         Defence Video
       </a>
       {% endif %}
       {% if site.defence_slides %}
       <a href="{{ site.defence_slides | escape }}" target="_blank" rel="noopener" aria-label="Slides (opens in a new tab)">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20 M4 3v13h16V3 M12 16v5 M8 21h8 M8 12l3-4 3 2 2-3"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20 M4 3v13h16V3 M12 16v5 M8 21h8 M8 12l3-4 3 2 2-3"/></svg>
         Slides
       </a>
       {% endif %}
