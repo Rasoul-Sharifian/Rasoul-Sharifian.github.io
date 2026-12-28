@@ -25,7 +25,7 @@
 
 <h2 id="phd-thesis">PhD Thesis &amp; Defence</h2>
 <div class="thesis">
-  <a href="{{ site.thesis_pdf }}" target="_blank" rel="noopener" aria-label="Open thesis PDF in a new tab">
+  <a href="{{ site.thesis_url }}" target="_blank" rel="noopener" aria-label="Open thesis on HAL in a new tab">
     <img src="./assets/img/thesis-cover.png" alt="" width="622" height="864" loading="lazy">
   </a>
   <div>
@@ -35,7 +35,7 @@
     <p><strong>Supervisor</strong> · Prof. Adrien Bartoli<br>
     <strong>Co-supervisor</strong> · Dr. Navid Rabbani</p>
     <div class="thesis-links">
-      <a class="thesis-primary" href="{{ site.thesis_pdf }}" target="_blank" rel="noopener" aria-label="Thesis PDF (opens in a new tab)">
+      <a class="thesis-primary" href="{{ site.thesis_url }}" target="_blank" rel="noopener" aria-label="Thesis on HAL (opens in a new tab)">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>
         Thesis
       </a>
