@@ -1,19 +1,23 @@
 # Basic Information 
 title: Rasoul Sharifian 
 position: R&D and Technology Transfer Engineer
-affiliation: EnCoV-SURGAR
+affiliation: SurgAR
+affiliation_link: https://www.surgar-surgery.com/
 email: rasoul.sharifian.cs (at) gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Rasoul Sharifian, medical computer vision, surgical augmented reality
+description: Rasoul Sharifian, PhD, develops computer vision methods for surgical augmented reality at SurgAR.
+canonical: https://rasoul-sharifian.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=jkZSLM0AAAAJ&hl=en&oi=ao
 cv_link: assets/files/rasoul_sharifian_cv.pdf
+thesis_pdf: https://encov.ip.uca.fr/publications/pubfiles/2026_Sharifian_PHDTHESIS.pdf
+defence_slides:
+defence_video:
 github_link: https://github.com/Rasoul-Sharifian
 linkedin: https://www.linkedin.com/in/rasoul-sharifian/
 #twitter: https://twitter.com/

@@ -1,63 +1,42 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Selected Publications</h2>
-
-<div class="publications">
-<ol class="bibliography">
-
-{% for link in site.data.publications.main %}
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1{% if link.image_fit == 'contain' %} teaser-contain{% endif %}"{% if link.image_fit == 'contain' %} style="width:270px;height:123px;object-fit:contain;object-position:center;background:#fff;box-sizing:border-box;padding:4px;"{% endif %}>
-    {% if link.conference_short %} 
-    <abbr class="badge">{{ link.conference_short }}</abbr>
-    {% endif %}
-    {% endif %}
-  </div>
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{{ link.pdf }}">{{ link.title }}</a></div>
-      <div class="author">{{ link.authors }}</div>
-      <div class="periodical"><em>{{ link.conference }}</em>
+<h2 id="publications">Selected Publications</h2>
+<ol class="papers">
+{% for paper in site.data.publications.main %}
+  <li>
+    <div class="paper-preview">
+      <span>{{ paper.venue }}</span>
+      <img src="{{ paper.image }}" alt="{{ paper.image_alt | escape }}" loading="lazy">
+    </div>
+    <div>
+      <h3><a href="{{ paper.resources.PDF }}">{{ paper.name }}</a></h3>
+      <p>{{ paper.title }}</p>
+      <p>{{ paper.authors | replace: 'Rasoul Sharifian', '<strong>Rasoul Sharifian</strong>' }}</p>
+      {% if paper.journal %}<p><em>{{ paper.journal }}</em></p>{% endif %}
+      <div class="paper-links">
+        {% for resource in paper.resources %}
+        <a href="{{ resource[1] }}" aria-label="{{ paper.name }} {{ resource[0] }}">{{ resource[0] }}</a>
+        {% endfor %}
       </div>
-    <div class="links">
-      {% if link.pdf %} 
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      {% endif %}
-      {% if link.website %}
-      <a href="{{ link.website }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Website</a>
-      {% endif %}
-      {% if link.dataset %}
-      <a href="{{ link.dataset }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Dataset</a>
-      {% endif %}
-      {% if link.models %}
-      <a href="{{ link.models }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">Models</a>
-      {% endif %}
-      {% if link.github %}
-      <a href="{{ link.github }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px;">GitHub</a>
-      {% endif %}
-      {% if link.code %} 
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-      {% endif %}
-      {% if link.page %} 
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
-      {% endif %}
-      {% if link.bibtex %} 
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
-      {% endif %}
-      {% if link.notes %} 
-      <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
-      {% endif %}
-      {% if link.others %} 
-      {{ link.others }}
-      {% endif %}
+      <p class="news-highlight">{{ paper.notes }}</p>
+    </div>
+  </li>
+{% endfor %}
+</ol>
+<a href="{{ site.google_scholar | escape }}">View all publications on Google Scholar →</a>
+
+<h2 id="phd-thesis">PhD Thesis &amp; Defence</h2>
+<div class="thesis">
+  <a href="{{ site.thesis_pdf }}" tabindex="-1" aria-hidden="true">
+    <img src="./assets/img/thesis-cover.png" alt="" width="622" height="864" loading="lazy">
+  </a>
+  <div>
+    <h3>Contributions to 3D Reconstruction and Deformable Registration from Images with Application to Minimally Invasive Surgery</h3>
+    <p>Université Clermont Auvergne, France · 17 July 2026</p>
+    <p><strong>Supervisor</strong> · Prof. Adrien Bartoli<br>
+    <strong>Co-supervisor</strong> · Dr. Navid Rabbani</p>
+    <div class="paper-links">
+      <a href="{{ site.thesis_pdf }}">Thesis PDF</a>
+      {% if site.defence_slides %}<a href="{{ site.defence_slides | escape }}">Defence Slides</a>{% endif %}
+      {% if site.defence_video %}<a href="{{ site.defence_video | escape }}">Defence Video</a>{% endif %}
     </div>
   </div>
-</div>
-</li>
-<br>
-
-{% endfor %}
-
-</ol>
 </div>

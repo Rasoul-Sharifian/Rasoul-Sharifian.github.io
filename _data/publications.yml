@@ -1,40 +1,57 @@
 main:
 
+- name: RODS-MPM
+  title: 'Registration by Optimisation over Differentiable Simulation: Topology-adaptive Deformable Registration with MPM'
+  authors: Rasoul Sharifian, Navid Rabbani, Adrien Bartoli
+  venue: WACV 2027
+  image: ./assets/img/RODS-MPM.png
+  notes: Early acceptance
+  resources:
+    PDF: https://encov.ip.uca.fr/publications/pubfiles/2027_Sharifian_etal_WACV_mpm.pdf
 
-- title: "Camera Augmentation: Enabling Uncalibrated Stereo Matching of Minimally-Invasive Surgery Images by Training from the Wealth of Public Synthetic Image Datasets"
-  authors: Sharifian, Rasoul; Navid, Rabbani; Yongcong, Zhang; Adrien, Bartoli
-  conference_short: IPCAI
-  pdf: https://encov.ip.uca.fr/publications/pubfiles/2026_Sharifian_etal_IJCARS_stereo.pdf
-  website: https://rasoul-sharifian.github.io/CATS/
-  models: https://drive.google.com/drive/folders/1YyuhrBO1VO9-nXw5LveIqXgPI2wUnEzo
-  github: https://github.com/Rasoul-Sharifian/CATS
-  image: ./assets/img/Monkey, CATS.svg
-  image_fit: contain
-  notes: Shortlisted for the Best Presentation Award at IPCAI 2026
+- name: CATS
+  title: 'Camera Augmentation: Enabling Uncalibrated Stereo Matching of Minimally-Invasive Surgery Images by Training from the Wealth of Public Synthetic Image Datasets'
+  authors: Rasoul Sharifian, Navid Rabbani, Yongcong Zhang, Adrien Bartoli
+  venue: IPCAI 2026
+  journal: International Journal of Computer Assisted Radiology and Surgery
+  image: ./assets/img/CATS.png
+  image_alt: "Stereo surgical images and disparity maps from IGEV++ and CATS-IGEV++"
+  notes: Shortlisted for the Best Presentation Award
+  resources:
+    PDF: https://encov.ip.uca.fr/publications/pubfiles/2026_Sharifian_etal_IJCARS_stereo.pdf
+    Project: https://rasoul-sharifian.github.io/CATS/
+    Code: https://github.com/Rasoul-Sharifian/CATS
+    Models: https://drive.google.com/drive/folders/1YyuhrBO1VO9-nXw5LveIqXgPI2wUnEzo
 
-
-- title: "SurgIPC: a Convex Image Perspective Correction Method to Boost Surgical Keypoint Matching"
-  authors: Sharifian, Rasoul; Adrien, Bartoli
-  conference_short: IPCAI
-  pdf: https://encov.ip.uca.fr/publications/pubfiles/2025_Sharifian_etal_IJCARS_flattening.pdf
-  github: https://github.com/Rasoul-Sharifian/SurgIPC
+- name: SurgIPC
+  title: 'SurgIPC: a Convex Image Perspective Correction Method to Boost Surgical Keypoint Matching'
+  authors: Rasoul Sharifian, Adrien Bartoli
+  venue: IPCAI 2025
+  journal: International Journal of Computer Assisted Radiology and Surgery
   image: ./assets/img/SurgIPC.png
-  notes: Shortlisted for the best ML paper in CAI at IPCAI
+  notes: Shortlisted for the Best ML Paper in CAI Award
+  resources:
+    PDF: https://encov.ip.uca.fr/publications/pubfiles/2025_Sharifian_etal_IJCARS_flattening.pdf
+    Code: https://github.com/Rasoul-Sharifian/SurgIPC
 
-
-- title: "The RoDEM Benchmark: Evaluating the Robustness of Monocular Single-shot Depth Estimation Methods in Minimally-Invasive Surgery"
-  authors: Sharifian, Rasoul; Navid, Rabbani; Adrien, Bartoli
-  conference_short: IPCAI
-  pdf: https://encov.ip.uca.fr/publications/pubfiles/2025_Sharifian_etal_IJCARS_depth.pdf
-  website: https://rasoul-sharifian.github.io/RoDEM/
-  dataset: https://drive.google.com/drive/folders/1d3e5y7ijcob1_qhPa6p1gLYR5bcJMdPj
-  github: https://github.com/Rasoul-Sharifian/RoDEM
+- name: RoDEM
+  title: 'The RoDEM Benchmark: Evaluating the Robustness of Monocular Single-shot Depth Estimation Methods in Minimally-Invasive Surgery'
+  authors: Rasoul Sharifian, Navid Rabbani, Adrien Bartoli
+  venue: IPCAI 2025
+  journal: International Journal of Computer Assisted Radiology and Surgery
   image: ./assets/img/RoDEM.png
-  notes: Early Accept
+  notes: Early acceptance
+  resources:
+    PDF: https://encov.ip.uca.fr/publications/pubfiles/2025_Sharifian_etal_IJCARS_depth.pdf
+    Project: https://rasoul-sharifian.github.io/RoDEM/
+    Code: https://github.com/Rasoul-Sharifian/RoDEM
+    Dataset: https://drive.google.com/drive/folders/1d3e5y7ijcob1_qhPa6p1gLYR5bcJMdPj
 
-- title: "Guiding Breast-Conservative Surgery by Augmented Reality from Preoperative MRI: Initial System Design and Retrospective Trials"
-  authors: Sharifian, Rasoul; Sabrina, Madad-Zadeh; N. Bourdel; A. Giro; W. Marraoui; C. Pomel; Adrien, Bartoli
-  conference_short: MICCAI Workshop
-  pdf: https://encov.ip.uca.fr/publications/pubfiles/2024_Sharifian_etal_DeepBreath_breast.pdf
+- name: AR Guidance for Breast Surgery
+  title: 'Guiding Breast-Conservative Surgery by Augmented Reality from Preoperative MRI: Initial System Design and Retrospective Trials'
+  authors: Rasoul Sharifian, Sabrina Madad-Zadeh, N. Bourdel, A. Giro, W. Marraoui, C. Pomel, Adrien Bartoli
+  venue: MICCAI Workshop 2024
   image: ./assets/img/BCS.png
-  notes: Early Accept
+  notes: Early acceptance
+  resources:
+    PDF: https://encov.ip.uca.fr/publications/pubfiles/2024_Sharifian_etal_DeepBreath_breast.pdf

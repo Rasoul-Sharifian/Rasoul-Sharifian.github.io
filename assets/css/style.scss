@@ -2,3 +2,37 @@
 ---
 
 @import "minimal-light";
+
+.research-topic {
+  font-size: 1rem;
+  margin: 0 0 .25rem;
+}
+
+@media screen and (min-width: 961px) {
+  .research-topic + p {
+    font-size: .9375rem;
+  }
+}
+
+.research-topic, .news-highlight, .news-archive summary {
+  color: #174e7a;
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .research-topic, .news-highlight, .news-archive summary { color: #92cdff; }
+}
+
+.news-archive {
+  margin-bottom: 1.5rem;
+
+  summary {
+    cursor: pointer;
+    width: fit-content;
+    padding: .35rem 0;
+  }
+  summary:hover { text-decoration: underline; }
+  &:not([open]) summary span:last-child,
+  &[open] summary span:first-child { display: none; }
+  ul { margin-top: .6rem; }
+}
