@@ -50,7 +50,7 @@ main:
 - name: AR Guidance for Breast Surgery
   title: 'Guiding Breast-Conservative Surgery by Augmented Reality from Preoperative MRI: Initial System Design and Retrospective Trials'
   authors: Rasoul Sharifian, Sabrina Madad-Zadeh, N. Bourdel, A. Giro, W. Marraoui, C. Pomel, Adrien Bartoli
-  venue: MICCAI Workshop 2024
+  venue: MICCAI 2024
   image: ./assets/img/BCS.png
   notes: Early acceptance
   resources:
