@@ -10,12 +10,12 @@ I hold a Ph.D. in Computer Vision, completed through a CIFRE industrial research
 
 ## Research Interests
 
-### Computer Vision & Differentiable Physics
+### Computer Vision
 {: .research-topic }
 
-3D reconstruction · Deformable registration · Differentiable simulation and rendering · Geometric&nbsp;vision
+3D reconstruction · Deformable registration · Geometric&nbsp;vision · Differentiable simulation and rendering
 
-### Surgical Data Science & Augmented Reality
+### Surgical Data Science
 {: .research-topic }
 
 Surgical navigation · Image-guided interventions · Surgical augmented reality · Clinical translation
@@ -23,7 +23,7 @@ Surgical navigation · Image-guided interventions · Surgical augmented reality 
 ### Multimodal Medical AI
 {: .research-topic }
 
-Medical image analysis · Multimodal learning · Vision-language models · Large language models
+Multimodal learning · Vision-language models · Large language models
 
 ## News
 
