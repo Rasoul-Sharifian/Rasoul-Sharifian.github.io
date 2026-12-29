@@ -46,11 +46,7 @@
         <h1>{{ site.title }}</h1>
 
         {% if site.position %}
-        <span class="job-title">{{ site.position }}</span>
-        <br>
-        {% endif %}
-        {% if site.affiliation %}
-        <a href="{{ site.affiliation_link }}" rel="noopener">{{ site.affiliation }}</a>
+        <span class="job-title">{{ site.position | escape }}{% if site.affiliation %} at <a href="{{ site.affiliation_link }}">{{ site.affiliation }}</a>{% endif %}</span>
         <br>
         {% endif %}
         {% if site.email %}
