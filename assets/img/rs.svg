@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Rasoul Sharifian</title>
+  <style>
+    rect { fill: #07375a }
+    path { fill: #fff }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #92cdff }
+      path { fill: #07375a }
+    }
+  </style>
+  <rect width="32" height="32" rx="7"/>
+  <path fill-rule="evenodd" d="M3 8h7c7 0 8 8 3 10l4 6h-4.5L9 18.5H7V24H3zm4 3.2v4.2h2.7c3.2 0 3.2-4.2 0-4.2z"/>
+  <path d="M28.5 9v3.4C25 10.4 21 10.5 21 12.3c0 2.4 8.5.8 8.5 7 0 5.3-7.1 6.3-12 3.9v-3.6c3.5 2 8 2.4 8 .1 0-2.5-8.5-.9-8.5-7C17 7.7 23.2 6.3 28.5 9Z"/>
+</svg>
